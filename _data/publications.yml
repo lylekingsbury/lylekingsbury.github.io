@@ -1,0 +1,105 @@
+# Publications, grouped by year, newest first.
+# The Publications page lists them in exactly this order. The research cards on the
+# Overview pick papers by their id (see the papers.html lines in index.html).
+#
+# To add a paper: copy an entry, paste it under the right year (add a new "- year:"
+# block if needed), and edit the fields. Indentation matters: use spaces, not tabs.
+#
+#   id         short unique name; only needed if a research card shows the paper
+#   title      paper title
+#   url        link for the title
+#   authors    author list; wrap your own name in <b>...</b>
+#   journal    full journal name (Publications page)
+#   short      shorter journal name for research cards (optional; defaults to journal)
+#   detail     text after the journal name, e.g. volume:article (optional)
+#   first      true for first or co-first author (green bar on the Publications page)
+#   tag        label on the Publications page, e.g. PREPRINT (optional)
+#   card_tag   label on the research card (optional)
+#   card_note  text after the authors on the research card (optional)
+#   links      extra links (optional): a list of text + url
+
+- year: 2026
+  papers:
+    - id: da-value
+      title: Dopaminergic reward signals shape foraging decisions through learned value expectations
+      url: https://www.biorxiv.org/content/10.64898/2026.10.21.760765v1
+      authors: "<b>Kingsbury L*</b>, May HV*, Uchida N"
+      journal: bioRxiv
+      first: true
+      tag: PREPRINT
+      card_note: "*equal contribution"
+
+- year: 2025
+  papers:
+    - id: orthogonal-integrators
+      title: Flexible foraging decisions by configuration of orthogonal integrator dynamics
+      url: https://www.biorxiv.org/content/10.1101/2025.11.14.688540v3
+      authors: "<b>Kingsbury L</b>, Zhang G, Sanguinetti-Scheck JI, Uchida N"
+      journal: bioRxiv
+      first: true
+      tag: "PREPRINT &middot; UNDER REVIEW"
+      card_tag: UNDER REVIEW
+    - id: inter-brain-ai
+      title: Inter-brain neural dynamics in biological and artificial intelligence systems
+      url: https://doi.org/10.1038/s41586-025-09196-4
+      authors: "Zhang X, Phi N, Li Q, Gorzek R, Zwingenberger N, Huang S, Zhou JL, <b>Kingsbury L</b>, Raam T, Wu YE, Wei D, Kao JC, Hong W"
+      journal: Nature
+    - id: competitive-integration
+      title: Competitive integration of time and reward explains value-sensitive foraging decisions and frontal cortex ramping dynamics
+      url: https://doi.org/10.1016/j.neuron.2025.07.008
+      authors: "Bukwich M, Campbell MG, Zoltowski D, <b>Kingsbury L</b>, Tomov MS, Stern J, Kim HR, Drugowitsch J, Linderman SW, Uchida N"
+      journal: Neuron
+
+- year: 2021
+  papers:
+    - id: affiliative-touch
+      title: Neural control of affiliative touch in prosocial interaction
+      url: https://doi.org/10.1038/s41586-021-03962-w
+      authors: "Wu YE, Dang J, <b>Kingsbury L</b>, Zhang M, Sun F, Hu RK, Hong W"
+      journal: Nature
+
+- year: 2020
+  papers:
+    - id: conspecific-sex
+      title: Cortical representations of conspecific sex shape social behavior
+      url: https://doi.org/10.1016/j.neuron.2020.06.020
+      authors: "<b>Kingsbury L*</b>, Huang S*, Raam T, Ye LS, Wei D, Hu RK, Ye L, Hong W"
+      journal: Neuron
+      first: true
+    - id: multi-brain
+      title: A multi-brain framework for social interaction
+      url: https://doi.org/10.1016/j.tins.2020.06.008
+      authors: "<b>Kingsbury L</b>, Hong W"
+      journal: Trends in Neurosciences
+      short: Trends Neurosci
+      first: true
+      tag: REVIEW
+      card_tag: REVIEW
+    - id: cnv-22q11
+      title: Reciprocal copy number variations at 22q11.2 produce distinct and convergent neurobehavioral impairments relevant for schizophrenia and autism spectrum disorder
+      url: https://doi.org/10.1016/j.biopsych.2019.12.028
+      authors: "Lin A, Vajdi A, Kushan-Wells L, Helleman G, Hansen LP, Jonas RK, Jalbrzikowski M, <b>Kingsbury L</b>, Raznahan A, Bearden CE"
+      journal: Biological Psychiatry
+
+- year: 2019
+  papers:
+    - id: across-brains
+      title: Correlated neural activity and encoding of behavior across brains of socially interacting animals
+      url: https://doi.org/10.1016/j.cell.2019.05.022
+      authors: "<b>Kingsbury L*</b>, Huang S*, Wang J, Gu K, Golshani P, Wu YE, Hong W"
+      journal: Cell
+      first: true
+      links:
+        - text: "Highlighted in <i>Cell</i>"
+          url: https://www.sciencedirect.com/science/article/pii/S0092867419306828
+        - text: Discussed in The New York Times
+          url: https://www.nytimes.com/2021/05/25/science/optogenetics-brain-social-behavior.html
+
+- year: 2016
+  papers:
+    - id: glia-elasticity
+      title: Myelinating glia differentiation is regulated by extracellular matrix elasticity
+      url: https://doi.org/10.1038/srep33751
+      authors: "Urbanski MM, <b>Kingsbury L</b>, Moussouros D, Kassim I, Mehjabeen S, Paknejad N, Melendez-Vasquez CV"
+      journal: Scientific Reports
+      detail: "6:33751"

@@ -1,0 +1,10 @@
+{%- comment -%}
+  Full publication list, grouped by year, built from _data/publications.yml.
+{%- endcomment -%}
+{%- for g in site.data.publications %}
+  <div class="yeargrp"><h3>{{ g.year }}</h3><div>
+{%- for p in g.papers %}
+    <div class="card pub{% if p.first %} first{% endif %}"><a class="t" target="_blank" rel="noopener" href="{{ p.url }}">{{ p.title }}</a><p class="a">{{ p.authors }}</p><p class="v"><i>{{ p.journal }}</i>{% if p.detail %} {{ p.detail }}{% endif %}{% if p.tag %}<span class="flag" style="margin:0">{{ p.tag }}</span>{% endif %}{% for l in p.links %}<a target="_blank" rel="noopener" href="{{ l.url }}">{{ l.text }}</a>{% endfor %}</p></div>
+{%- endfor %}
+  </div></div>
+{% endfor -%}

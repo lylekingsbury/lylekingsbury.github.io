@@ -1,0 +1,14 @@
+# Site settings for https://lylekingsbury.github.io
+# (GitHub rebuilds the site a minute or so after any change is committed.)
+
+title: Lyle Kingsbury
+description: >-
+  Neuroscientist studying the neurocomputational foundations of flexible
+  cognition. Helen Hay Whitney Fellow in the Uchida Lab, Harvard University.
+
+url: "https://lylekingsbury.github.io"
+baseurl: ""
+
+# Files in the repository that should not be published on the site.
+exclude:
+  - README.md

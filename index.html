@@ -1,0 +1,127 @@
+---
+layout: default
+---
+<!-- The whole site is this one page with two views: Overview and Publications (#publications).
+     Shared parts: _layouts/default.html (page frame), _includes/sidebar.html, assets/css/site.css, assets/js/site.js.
+     Papers live in _data/publications.yml. -->
+<figure class="banner"><img src="{{ '/assets/img/banner.jpg' | relative_url }}" width="1988" height="332" alt="Animals foraging: a rabbit and a groundhog in tall grass, two robins eating winterberries, and a coyote crossing a lawn"><figcaption><svg class="cam" viewBox="0 0 16 14" aria-hidden="true"><path d="M5.2 1.5h5.6l1.1 1.8h2.1a1 1 0 0 1 1 1v7.2a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4.3a1 1 0 0 1 1-1h2.1z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><circle cx="8" cy="7.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="12.6" cy="5.2" r=".7" fill="currentColor"/></svg>Photos: Naoshige Uchida</figcaption></figure>
+<main>
+<!-- ======================= OVERVIEW TAB ======================= -->
+<div id="view-home">
+  <div class="theme">
+    <h2>Neurocomputational foundations of flexible cognition</h2>
+    <div class="theme-body">
+    <p>We live in an uncertain world complicated by new technologies, cultural shifts, environmental disruptions, and the unpredictability of those around us. Navigating these challenges requires a critical capacity for flexibility in how we think and solve problems. Shaped by the demands of evolutionary history, our brains have equipped us with flexible cognitive abilities, freeing us from lives of thoughtless reflex &ndash; yet we understand little about how this works at the biological level. <i>How do cells and circuits in the brain represent and process information, allowing us to think flexibly, make good decisions, and adapt to a world in flux?</i></p>
+    <p>My research aims to understand the neurocomputational foundations of flexible cognition. We can use animals to study this, because for many of them, survival depends on flexible thinking to solve everyday problems like finding food, avoiding threats, and navigating social interactions. My scientific approach leverages innate foraging and social behaviors in mice to probe how they make decisions to solve problems and adapt their strategies under changing circumstances. Combining these with computational modeling, recordings of brain activity, and circuit manipulations, we can reveal new insights into the organizing principles and neural basis of mammalian cognition, with broad implications for human health and our understanding of natural intelligence.</p>
+    <p>In my Ph.D. and postdoc, I have used this approach to elucidate how the brain enables flexible decision-making and orchestrates social interactions. My ongoing (and future) work builds on these discoveries, aiming to construct a unified mechanistic model of how neural solutions to core cognitive problems are learned, adapted, and flexibly used to solve real-world challenges.</p>
+    </div>
+  </div>
+
+  <section id="research">
+    <h2 class="sec-title">Research directions and contributions</h2>
+    <div class="tiles">
+      <a class="card tile" href="#foraging"><span class="tname">Flexible decision-making</span><p>How do we adjust cognitive strategies across different contexts?</p></a>
+      <a class="card tile" href="#dopamine"><span class="tname">Learning mechanisms</span><p>How do we learn cognitive strategies from experience in the world?</p></a>
+      <a class="card tile" href="#social"><span class="tname">Social cognition</span><p>How does the social world shape our thinking and behavior?</p></a>
+    </div>
+
+    <article class="card qcard" id="foraging">
+      <div class="qhead"><h3>Flexible decision-making</h3><p class="qq">How do we adjust cognitive strategies across different contexts?</p><p class="meta">Postdoc &middot; Harvard</p></div>
+      <div class="qbody">
+        <div class="qintro">
+          <div class="desc">
+          <p>A fundamental function of the brain is to direct animals toward life-sustaining resources such as food and water and to enable efficient and effective strategies for acquiring them. Animals are often faced with &ldquo;stay-or-leave&rdquo; foraging decisions comparing local benefits against future potential (<i>should I keep harvesting these berries or leave in search of other opportunities?</i>). We humans also routinely solve such foraging problems &ndash; for example, when navigating stalls at a market, searching for information online, or making the rounds at a party.</p>
+          <p>Using foraging in mice as a model of flexible cognition, we studied how mice make stay-or-leave decisions and adapt their decision strategies across different environment contexts. By measuring brain activity, we found that neurons in the frontal cortex compute leaving decisions by integrating local time investment against resource gains (a neural integrator), triggering leaving behavior when local gains are no longer worth staying for. In different environments, these integrators are represented in distinct neural populations (i.e. separate subspaces), allowing different &ldquo;versions&rdquo; of the decision computation calibrated to each environment to co-exist without interference. These findings suggest that the brain uses a subspace coding structure for context-dependent cognitive processing. Current work aims to dissect the cell and circuit mechanisms that organize this &ndash; or that fail to in states of cognitive dysfunction.</p>
+          </div>
+          <figure class="fig fig-img" data-fit><img src="{{ '/assets/img/dir1_fig.png' | relative_url }}" width="762" height="1492" loading="lazy" alt="Schematic of stay-or-leave foraging: a mouse decides whether to keep harvesting a depleting resource or leave; a neural integrator decision variable rises with time, drops with each reward, and triggers leaving at a threshold; in two environments, the decision variables are coded by different neurons in near-orthogonal population subspaces."></figure>
+        </div>
+        <p class="papers-label">Papers</p>
+        {% include papers.html ids="orthogonal-integrators,competitive-integration" %}
+      </div>
+    </article>
+
+    <article class="card qcard" id="dopamine">
+      <div class="qhead"><h3>Learning mechanisms</h3><p class="qq">How do we learn cognitive strategies from experience in the world?</p><p class="meta">Postdoc &middot; Harvard</p></div>
+      <div class="qbody">
+        <div class="qintro">
+          <p class="desc">Imagine navigating a market &ndash; <i>how would its overall quality, or your specific expectations, change how you spend time visiting different stalls?</i> To forage effectively, animals must learn and calibrate strategies to features of the environment such as resource availability. We studied how mice adapt foraging decisions in resource-poor or rich environments and how they learn strategies for making stay-or-leave foraging decisions. Contrary to classical foraging theory, we found that mice systematically invest more time in resource locations from which they expect more rewards, and that these reward (or &ldquo;value&rdquo;) expectations are constructed by dopaminergic signals used to drive reinforcement learning in the brain. We were able to &ldquo;hijack&rdquo; this system using optogenetics to inflate reward signals, driving mice to alter their foraging strategy based on fictive reward expectations. Ongoing work is focused on how the reward learning system interacts with decision-making circuits to calibrate foraging strategies and adapt them on the fly when conditions change.</p>
+          <figure class="fig"><svg viewBox="0 0 240 160" role="img" aria-label="Reward triggers a dopamine burst that updates the expected value of the environment, which guides whether the mouse stays"><use href="#art-dopamine"/></svg></figure>
+        </div>
+        <p class="papers-label">Papers</p>
+        {% include papers.html ids="da-value" %}
+      </div>
+    </article>
+
+    <article class="card qcard" id="social">
+      <div class="qhead"><h3>Social cognition</h3><p class="qq">How does the social world shape our thinking and behavior?</p><p class="meta">Ph.D. &middot; UCLA</p></div>
+      <div class="qbody">
+        <div class="qintro">
+          <p class="desc">Flexible cognitive abilities evolved to meet the challenge of living in a changing and uncertain world. In ecological context, this dynamism comes mostly from the behavior of other animals, which constantly shapes and re-shapes how we think and behave. Yet very little is known about this social dimension of cognition &ndash; how social choices are made, how they drive reciprocal behavior, and how other behaviors like foraging are influenced by the interactive context. In my Ph.D. work, I studied how the frontal cortex orchestrates free-form social interactions in pairs of mice. Using large-scale recordings with miniaturized microscopes, we found that frontal cortex neurons encode the sex (male/female) of other mice and control directed social engagement. Using simultaneous recordings, we also discovered that neural activity becomes synchronized across the brains of interacting mice, which may reflect a state of shared engagement and mutual influence. Ongoing work uses competitive foraging in groups as an experimental paradigm to study the neural basis of flexible decision-making in real-world social settings.</p>
+          <figure class="fig fig-img"><img src="{{ '/assets/img/dir3_fig.png' | relative_url }}" width="1330" height="1268" loading="lazy" alt="Schematic of social cognition: frontal cortex neurons code the sex of other mice and guide whether a mouse interacts with a male or a female; neural activity becomes synchronized across the brains of two interacting mice."></figure>
+        </div>
+        <p class="papers-label">Papers</p>
+        {% include papers.html ids="across-brains,conspecific-sex,multi-brain,affiliative-touch,inter-brain-ai" %}
+      </div>
+    </article>
+    <a class="more" href="#publications">Full publication list &rarr;</a>
+  </section>
+
+  <section id="teaching">
+    <h2 class="sec-title">Teaching</h2>
+    <ul class="tlist">
+      <li><div><b>Experimental Neuroscience</b><br><span class="where"><strong>Co-instructor</strong> &middot; High school course, Belmont Hill School &middot; with Harry Goldberg</span><p class="tdesc">Advanced high-school course on experimental methods in neuroscience, including hands-on intra/extracellular electrophysiology labs in invertebrates (e.g. cockroaches, crayfish, fruit flies) and algae (<i>Chara</i>), and lectures on introductory statistics.</p></div><span class="term">Spring 2026</span></li>
+      <li><div><b>Systems Neuroscience</b><br><span class="where"><strong>Teaching assistant</strong> &middot; Graduate course, UCLA Neuro M205 &middot; with Dean Buonomano</span><p class="tdesc">Covered sensory processing, computational models of learning and memory (e.g. plasticity rules, Hopfield networks), object perception and convolutional neural networks, executive functions, and motor control.</p></div><span class="term">Winter 2020</span></li>
+      <li><div><b>Neurophysiology</b><br><span class="where"><strong>Teaching assistant</strong> &middot; Graduate course, UCLA Neuro M202 &middot; with Tom O&rsquo;Dell</span><p class="tdesc">Covered electrical signaling in neurons, ion homeostasis and action potentials (e.g. Goldman/GHK equations, Hodgkin&ndash;Huxley model), synaptic transmission and neuromodulation, plasticity, and retinal physiology.</p></div><span class="term">Fall 2017</span></li>
+      <li><div><b>Neuroscientific Methods</b><br><span class="where"><strong>Co-instructor</strong> &middot; Graduate course, UCLA Neuro 210B &middot; with Anne Andrews</span><p class="tdesc">Student-run seminar course on neuroscience methods. With Amy Lin, developed a new curriculum including topics (e.g. genetic informatics, neural recording and manipulation, imaging) and weekly readings, led class discussions, and designed/evaluated student projects. <a target="_blank" rel="noopener" href="{{ '/assets/files/neuro210b-syllabus-2017.pdf' | relative_url }}">Syllabus (PDF)</a></p></div><span class="term">Winter 2017</span></li>
+      <li><div><b>Functional Neuroanatomy</b><br><span class="where"><strong>Teaching assistant</strong> &middot; Undergraduate course, UCLA Neuro 201 &middot; with Mayumi Prins</span><p class="tdesc">Developed and led laboratory exercises including tissue dissections (e.g. sheep and pig brains) and histology, designed some course materials and small group lessons, and presented review sessions for exam preparation.</p></div><span class="term">Fall 2016</span></li>
+    </ul>
+    <p class="mentor">Mentored 12 high school, undergraduate, and graduate trainees in research projects.</p>
+  </section>
+
+  <section id="honors">
+    <h2 class="sec-title">Honors</h2>
+    <div class="cat">
+      <h3>Fellowships &amp; funding</h3>
+      <ul class="bullets">
+        <li><div class="item"><span>Helen Hay Whitney Foundation Fellowship</span><span class="y">2023&ndash;26</span></div></li>
+        <li><div class="item"><span>NIH F31 Ruth L. Kirschstein NRSA</span><span class="y">2018&ndash;21</span></div></li>
+        <li><div class="item"><span>NIH/NINDS T32 Training Program in Neural Microcircuits</span><span class="y">2017&ndash;18</span></div></li>
+        <li><div class="item"><span>ARCS Foundation Fellowship</span><span class="y">2016&ndash;19</span></div></li>
+      </ul>
+    </div>
+    <div class="cat">
+      <h3>Prizes &amp; awards</h3>
+      <ul class="bullets">
+        <li><div class="item"><span>Donald B. Lindsley Prize in Behavioral Neuroscience <span class="d">&middot; Society for Neuroscience</span></span><span class="y">2022</span></div></li>
+        <li><div class="item"><span>University of Z&uuml;rich Brain Diseases Prize <span class="d">&middot; UZH Foundation</span></span><span class="y">2022</span></div></li>
+        <li><div class="item"><span>Harold M. Weintraub Graduate Student Award <span class="d">&middot; Fred Hutch Cancer Center</span></span><span class="y">2021</span></div></li>
+        <li><div class="item"><span>Samuel Eiduson Student Lecture Award <span class="d">&middot; UCLA</span></span><span class="y">2020</span></div></li>
+        <li><div class="item"><span>SfN Travel Award <span class="d">&middot; UCLA Brain Research Institute &amp; Semel Institute</span></span><span class="y">2019</span></div></li>
+        <li><div class="item"><span>Else Seringhaus Award in Biological Sciences <span class="d">&middot; Hunter College</span></span><span class="y">2015</span></div></li>
+        <li><div class="item"><span>Most Outstanding Research Award <span class="d">&middot; Hunter College</span></span><span class="y">2014</span></div></li>
+        <li><div class="item"><span>Thomas Hunter Honors Program <span class="d">&middot; Hunter College</span></span><span class="y">2013&ndash;15</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="path">
+    <h2 class="sec-title">Path</h2>
+    <div class="steps">
+      <div class="card step"><span class="y">2012&ndash;2015</span><b>B.A., Bioinformatics</b><p>Hunter College, CUNY &middot; <a target="_blank" rel="noopener" href="https://www.hunter.cuny.edu/people/carmen-melendez-vasquez/">Melendez Lab</a></p></div>
+      <div class="card step"><span class="y">2015&ndash;2021</span><b>Ph.D., Neuroscience</b><p>UCLA &middot; <a target="_blank" rel="noopener" href="https://www.hong-lab.org/">Hong Lab</a></p></div>
+      <div class="card step now"><span class="y">2021&ndash;NOW</span><b>Postdoctoral training</b><p>Harvard &middot; <a target="_blank" rel="noopener" href="https://uchidalab.hsites.harvard.edu/people/nao-uchida">Uchida Lab</a></p></div>
+    </div>
+  </section>
+  <footer>Last updated {{ site.time | date: "%B %Y" }}</footer>
+</div>
+
+<!-- ======================= PUBLICATIONS TAB ======================= -->
+<div id="view-pubs" hidden>
+  <div class="pubs-head">
+    <div><h2>Publications</h2><p class="key"><i></i>First or co-first author &middot; * equal contribution</p></div>
+  </div>
+
+{% include publication-list.html %}
+  <footer>Last updated {{ site.time | date: "%B %Y" }}</footer>
+</div>
+</main>
